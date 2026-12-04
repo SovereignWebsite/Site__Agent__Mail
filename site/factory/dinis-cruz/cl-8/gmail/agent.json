@@ -9,14 +9,9 @@
     "signing_fingerprint": "sha256:6b88a50aaf651aa7",
     "file": "site/keys/cl-8.mail.gmail.json"
   },
-  "state": "done: handed over, waiting for leaver JML and archive by cl-8.conductor.gmail",
-  "waiting_on": [
-    {
-      "what": "leaver JML record and archive",
-      "who": "cl-8.conductor.gmail@dinis",
-      "since": "2026-12-04T03:12Z"
-    }
-  ],
+  "state": "left: wound down, key retired; archive by cl-8.conductor.gmail",
+  "waiting_on": [],
   "ends": "on hand-over of both answers to cl-8.crm.email, or Tue 8 Dec 2026 13:00 UTC, whichever is first",
-  "updated": "2026-12-04T03:12Z"
+  "updated": "2026-12-04T03:14Z",
+  "reports_to": "cl-8.conductor.gmail@dinis"
 }

@@ -1,0 +1,316 @@
+{
+ "schema": "agent.jml/1",
+ "event": "leaver",
+ "agent": "cl-8.mail.gmail@dinis",
+ "account": "cl-8",
+ "cell": "Gmail",
+ "session": "https://claude.ai/code/session_015gaHdcRUHrKxkorkTftf2W",
+ "at": "2026-12-04T03:14Z",
+ "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+ "change": "",
+ "checks": [
+  {
+   "group": "identity",
+   "id": "name",
+   "label": "Name as signed and as titled",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "b7a2da1",
+    "cmd": "git log -1 --format=%(trailers:key=Agent,valueonly) b7a2da1",
+    "out": "cl-8.mail.gmail@dinis"
+   },
+   "note": "Session title: ⚫ 💤 🛠️ cl-8.mail.gmail@dinis"
+  },
+  {
+   "group": "identity",
+   "id": "session",
+   "label": "Session link",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/agent.json"
+   },
+   "note": "agent.json session equals https://claude.ai/code/session_015gaHdcRUHrKxkorkTftf2W"
+  },
+  {
+   "group": "identity",
+   "id": "key-published",
+   "label": "Key published here, key file only in its commit",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/9ed99c3/site/keys/cl-8.mail.gmail.json",
+    "commit": "9ed99c3"
+   },
+   "note": "signing_fingerprint sha256:6b88a50aaf651aa7"
+  },
+  {
+   "group": "identity",
+   "id": "signing-verified",
+   "label": "My commits verify against my key alone",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "919e496",
+    "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only the ssh key from site/keys/cl-8.mail.gmail.json> verify-commit 919e496",
+    "out": "Good \"git\" signature for cl-8.mail.gmail@dinis with ECDSA key SHA256:tLTPYDcIIxCR5fMMMg2MC65G7113eFz3yNsB8PfE9Ng"
+   },
+   "note": "Also Good for 9ed99c3, 51db7bd, b7a2da1, a255041."
+  },
+  {
+   "group": "identity",
+   "id": "area",
+   "label": "Area files and index entry",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/",
+    "path": "site/factory/index.json"
+   },
+   "note": "agent.json, now.md, role.md, restart.md present; index.json lists cl-8.mail.gmail@dinis."
+  },
+  {
+   "group": "mandate",
+   "id": "instructs",
+   "label": "Who instructs",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/role.md"
+   },
+   "note": "Dinis Cruz in this session; a signed cl-8.decisions record also counts. Dinis never wrote in this session."
+  },
+  {
+   "group": "mandate",
+   "id": "mandate",
+   "label": "The words that started me",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "quote": "Start one Gmail worker, cl-8.mail.gmail@dinis (title with 🛠️), with SovereignWebsite/Site__Agent__Mail as source_url, area site/factory/dinis-cruz/cl-8/gmail/.",
+    "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/0ac6bcf/site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-final.json (action 1)"
+   },
+   "note": "Relayed to me by cl-8.conductor.gmail's start prompt and brief (Site__Agent__Conductor 2eedaa8)."
+  },
+  {
+   "group": "mandate",
+   "id": "reports-to",
+   "label": "Reports to",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/agent.json"
+   },
+   "note": "started_by cl-8.conductor.gmail@dinis, Gmail cell, account cl-8."
+  },
+  {
+   "group": "mandate",
+   "id": "role",
+   "label": "Role written",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/role.md"
+   },
+   "note": "Has 'I do' and 'I never'."
+  },
+  {
+   "group": "policy",
+   "id": "abp",
+   "label": "ABP in force",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "items": [
+     {
+      "repo": "SovereignWebsite/Site__Agent__Mail@919e496",
+      "path": "site/policy/abp.json",
+      "sha256": "a089d594e33237fa"
+     }
+    ]
+   },
+   "note": "version 1; agent rules followed, not yet enforced automatically on this site (its enforced_today)."
+  },
+  {
+   "group": "policy",
+   "id": "grant",
+   "label": "My role in the ABP",
+   "status": "partial",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/policy/abp.json"
+   },
+   "note": "none: unidentified. The ABP names only keeper and factory; CLAUDE.md lets each agent of this type keep its own area, which is all I changed."
+  },
+  {
+   "group": "policy",
+   "id": "claude-md",
+   "label": "CLAUDE.md",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "items": [
+     {
+      "repo": "SovereignWebsite/Site__Agent__Mail@919e496",
+      "path": "CLAUDE.md",
+      "sha256": "adcfc875a65d6b88"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "group": "policy",
+   "id": "hold",
+   "label": "No HOLD.md",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "cmd": "test -e HOLD.md && echo HOLD || echo noHOLD",
+    "out": "noHOLD"
+   },
+   "note": ""
+  },
+  {
+   "group": "repositories",
+   "id": "repos",
+   "label": "Repositories and access",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "b7a2da1"
+   },
+   "note": "Push: SovereignWebsite/Site__Agent__Mail dev, attached as source. Read by git clone --depth 1, no attach: Site__Agent__Conductor, Site__Agent__Decisions, Site__Tool__Google__Gmail (history fetched for the pin), Site__Tool__CRM, Site__Agent__ABP. No refusals."
+  },
+  {
+   "group": "access",
+   "id": "connectors",
+   "label": "Connectors",
+   "status": "partial",
+   "proof": "session",
+   "evidence": {
+    "tool": "session tool list",
+    "result": "Google Drive connector (df1ab13c-...) and Claude Docs connector (1a59c906-...) attached; neither granted; neither used."
+   },
+   "note": "Attached and unused, as the record requires (no Gmail or Google connector)."
+  },
+  {
+   "group": "access",
+   "id": "secrets",
+   "label": "Secrets held",
+   "status": "done",
+   "proof": "session",
+   "evidence": {
+    "tool": "stat -c '%a %n'",
+    "result": "700 ~/.sw-secret; 600 ~/.sw-secret/bundle.json, sgit-pass, signing; sgit key under ~/.sg-send/keys/"
+   },
+   "note": "Names only; never read or printed; they end with this container. No request_credential."
+  },
+  {
+   "group": "access",
+   "id": "vaults",
+   "label": "Vaults",
+   "status": "n/a",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/role.md"
+   },
+   "note": "No vault opened or held."
+  },
+  {
+   "group": "access",
+   "id": "schedules",
+   "label": "Scheduled wakes",
+   "status": "n/a",
+   "proof": "session",
+   "evidence": {
+    "tool": "none created",
+    "result": "no create_trigger or send_later call in this session"
+   },
+   "note": ""
+  },
+  {
+   "group": "access",
+   "id": "sessions",
+   "label": "Starting or archiving sessions",
+   "status": "n/a",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/role.md"
+   },
+   "note": "A worker; none started or archived."
+  },
+  {
+   "group": "leaver",
+   "id": "state-saved",
+   "label": "now.md, restart.md and debrief final",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/gmail/now.md",
+    "cmd": "git log -1 --format=%h -- site/factory/dinis-cruz/cl-8/gmail/jml-leaver.json && git show <that commit>:site/factory/dinis-cruz/cl-8/gmail/now.md"
+   },
+   "note": "now.md holds the debrief; restart.md says wound down."
+  },
+  {
+   "group": "leaver",
+   "id": "handover",
+   "label": "Handover",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/gmail/restart.md",
+    "cmd": "git log -1 --format=%h -- site/factory/dinis-cruz/cl-8/gmail/jml-leaver.json && git show <that commit>:site/factory/dinis-cruz/cl-8/gmail/restart.md"
+   },
+   "note": "none, wound down; answers handed to cl-8.crm.email (note at b7a2da1)."
+  },
+  {
+   "group": "leaver",
+   "id": "keys-retired",
+   "label": "Key retired",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/keys/cl-8.mail.gmail.json",
+    "cmd": "git log -1 --format=%h -- site/factory/dinis-cruz/cl-8/gmail/jml-leaver.json && git show <that commit>:site/keys/cl-8.mail.gmail.json"
+   },
+   "note": "status retired in this commit. No vault access to reseal."
+  },
+  {
+   "group": "leaver",
+   "id": "schedules-off",
+   "label": "Wakes disabled",
+   "status": "n/a",
+   "proof": "session",
+   "evidence": {
+    "tool": "none created",
+    "result": "no scheduled task wakes this session"
+   },
+   "note": ""
+  },
+  {
+   "group": "leaver",
+   "id": "run-report",
+   "label": "Run report",
+   "status": "n/a",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/policy/abp.json"
+   },
+   "note": "This repository has no abp/runs/ and its ABP sets no run report (R10 not in it); the run is summarised in now.md's debrief."
+  },
+  {
+   "group": "leaver",
+   "id": "archived",
+   "label": "Archive",
+   "status": "partial",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/dev/site/factory/dinis-cruz/cl-8/gmail/restart.md",
+    "source": "cl-8.conductor.gmail@dinis"
+   },
+   "note": "partial: by cl-8.conductor.gmail after this commit."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
-# Restart: taking over cl-8.mail.gmail@dinis
+# Restart: cl-8.mail.gmail@dinis (wound down)
 
-1. Read CLAUDE.md and START.md of this repository, then the authority record (agent.json, `authority`) and the brief: Site__Agent__Conductor dev `site/factory/dinis-cruz/cl-8/gmail/briefs/cl-8.mail.gmail.md` (commit 2eedaa8).
-2. Make your own key (`bash tools/setup-signing.sh <name> <session-url>`); first commit the key file only.
-3. Read `now.md`: if the answers note is committed and both cl-8.crm.email and cl-8.conductor.gmail were told, the task is done; wait for the leaver record by the conductor.
-4. Otherwise clone Site__Tool__Google__Gmail (dev) and Site__Tool__CRM (dev) with `--depth 1` and finish the note in `notes/`.
-5. This worker ends on hand-over or Tue 8 Dec 2026 13:00 UTC, whichever is first; it is not kept on without a new decision.
+This worker is finished and is not to be restarted: its task (two answers for cl-8.crm.email) is done and handed over, and its record (Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json, 0ac6bcf) does not keep it on without a new decision.
+
+Handover: none, wound down; answers handed to cl-8.crm.email (notes/2026-12-04__answers-for-cl-8-crm-email.md, commit b7a2da1). Its key (site/keys/cl-8.mail.gmail.json) is retired.
+
+If a new decision asks for follow-up work, a new session starts under a new name or as a successor: make your own key with `bash tools/setup-signing.sh`, read CLAUDE.md, START.md, this area's role.md, now.md and the note, then write a joiner jml.json naming this session as predecessor.

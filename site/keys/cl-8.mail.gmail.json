@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.mail.gmail@dinis",
   "session": "https://claude.ai/code/session_015gaHdcRUHrKxkorkTftf2W",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:ecb134684aa56976",
   "signing_fingerprint": "sha256:6b88a50aaf651aa7",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEYyI2mmdsPoGztPKVrLdFAKQmPYQx3KF4bMWnlw+7LHoryjtzpqxpVTN01hqpNMzFwRkgAPzqfcFtyogpqZZaU=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:ecb134684aa56976",
     "signing_fingerprint": "sha256:6b88a50aaf651aa7"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-04: the session wound down; answers handed to cl-8.crm.email. No commit after this one is signed with this key."
 }
