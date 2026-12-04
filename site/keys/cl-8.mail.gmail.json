@@ -14,5 +14,5 @@
     "signing_fingerprint": "sha256:6b88a50aaf651aa7"
   },
   "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
-  "retired": "2026-12-04: the session wound down; answers handed to cl-8.crm.email. No commit after this one is signed with this key."
+  "retired": "2026-12-04: retired at 2d19deb when the session wound down (answers handed to cl-8.crm.email). One later commit, correcting jml-leaver.json evidence at cl-8.conductor.gmail's request, is signed with it; none after that."
 }

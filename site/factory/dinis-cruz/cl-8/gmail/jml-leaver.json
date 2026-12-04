@@ -65,10 +65,10 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/919e496/site/factory/dinis-cruz/cl-8/gmail/",
-    "path": "site/factory/index.json"
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Mail/blob/2d19deb/site/factory/dinis-cruz/cl-8/gmail/",
+    "path": "site/factory/dinis-cruz/cl-8/gmail/"
    },
-   "note": "agent.json, now.md, role.md, restart.md present; index.json lists cl-8.mail.gmail@dinis."
+   "note": "agent.json, now.md, role.md, restart.md present; site/factory/index.json lists cl-8.mail.gmail@dinis."
   },
   {
    "group": "mandate",
@@ -89,7 +89,9 @@
    "proof": "public",
    "evidence": {
     "quote": "Start one Gmail worker, cl-8.mail.gmail@dinis (title with 🛠️), with SovereignWebsite/Site__Agent__Mail as source_url, area site/factory/dinis-cruz/cl-8/gmail/.",
-    "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/0ac6bcf/site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-final.json (action 1)"
+    "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/0ac6bcf/site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-final.json (action 1)",
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/0ac6bcf/site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-final.json",
+    "commit": "0ac6bcf"
    },
    "note": "Relayed to me by cl-8.conductor.gmail's start prompt and brief (Site__Agent__Conductor 2eedaa8)."
   },
