@@ -1,5 +1,21 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "mail.agents.sovereignweb.site",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "cl-8",
+          "agents": [
+            {
+              "name": "cl-8.mail.gmail@dinis",
+              "role": "gmail",
+              "agent": "factory/dinis-cruz/cl-8/gmail/agent.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

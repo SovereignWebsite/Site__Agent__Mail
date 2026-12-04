@@ -1,0 +1,10 @@
+{
+  "agent": "cl-8.mail.gmail@dinis",
+  "events": [
+    { "kind": "joiner", "at": "2026-12-04T03:09Z", "by": "cl-8.mail.gmail@dinis", "started_by": "cl-8.conductor.gmail@dinis",
+      "session": "https://claude.ai/code/session_015gaHdcRUHrKxkorkTftf2W",
+      "authority": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json (0ac6bcf)",
+      "key": "sha256:6b88a50aaf651aa7 (site/keys/cl-8.mail.gmail.json, commit 9ed99c3)",
+      "access": "Site__Agent__Mail dev, own area only; other repositories read by clone, no attach" }
+  ]
+}
